@@ -1,0 +1,9 @@
+{
+  "name": "AI Video Narrator",
+  "description": "An application that allows users to record or upload a video tutorial, and then uses AI to optimize the narration by removing silences and filler words, with an option for human-like neural voices.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
